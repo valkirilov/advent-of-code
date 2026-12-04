@@ -1,0 +1,11 @@
+
+> advent-of-code-2025@2.0.2.5 2026-4:example-part-1
+> ts-node 4/solution-part-1.ts example-part-1.in
+
+Line 1: rgbrgbrgbr -> 3
+Line 2: ?rv -> 2
+Line 3: o??v???y -> 5
+Line 4: ??bg?v?? -> 4
+Line 5: ??b????? -> 1
+Line 6: ??? -> 1
+16
