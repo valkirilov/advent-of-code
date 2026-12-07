@@ -1,0 +1,25 @@
+
+
+A is at 10606,13707
+ - fixed coordinates, add it to normalized
+B is +17,-161 from A
+ - it's relative to a points
+ - is the relative point normalized
+    - yes, calculate the offset
+    - add the new point to the normalized
+C is -91,+60 from D
+ - it's relatvie to a point
+ - is the relative pont normalized
+    - no, go and find the point
+        - is D nortrmalized, no
+        - is D relative, no
+        - is D between, yes 
+            - go and find information for each of the points
+                - E is normalzied, done
+                - B is normlaized, done
+            - calculate the new point based on the values
+E is at 10379,13888
+G is +0,-0 from H
+SHOVEL is between F and C
+F is at 9960,13817
+D is between E and B
